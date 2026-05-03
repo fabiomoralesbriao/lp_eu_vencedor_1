@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-brand-deep: #020B14;
+  --color-brand-navy: #061727;
+  --color-brand-blue-accent: #0A2740;
+  --color-brand-gold: #D8A94B;
+  --color-brand-gold-light: #E6C06A;
+  --color-brand-gold-glow: #F4D69A;
+  --color-brand-cream: #F8F5EE;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-deep text-brand-cream font-sans antialiased;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D8A94B 0%, #F4D69A 50%, #E6C06A 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #D8A94B 0%, #F4D69A 50%, #E6C06A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.premium-card {
+  @apply bg-brand-navy/40 border border-brand-gold/20 backdrop-blur-sm rounded-xl overflow-hidden;
+}
+
+.luminous-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(216, 169, 75, 0.4) 50%, transparent 100%);
+}
